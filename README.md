@@ -50,8 +50,8 @@ colocar etiquetas y títulos adecuados en la propia gráfica (se valorará posit
 >| **Percusivo (extinción)** | 2 | 0.01 | 1.0 | 0.0 | 0.05 | Ataque rápido y caída lenta hasta 0 antes del NoteOff ($t = 1.5\text{ s}$). |
 >| **Percusivo (cortado)** | 2 | 0.01 | 1.0 | 0.0 | 0.05 | NoteOff en $t = 0.4\text{ s}$ que interrumpe el decay y fuerza un release rápido. |
 >| **Plano** | 3 | 0.1 | 0.0 | 1.0 | 0.1 | Ataque rápido hasta el nivel de mantenimiento sin sobrecarga y liberación rápida. |
->
->![Envolventes ADSR](img/adsr_curvas.png)
+
+![Envolventes ADSR](img/adsr_curvas.png)
 
 
 ### Instrumentos Dumb y Seno.
